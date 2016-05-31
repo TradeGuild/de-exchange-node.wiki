@@ -1,7 +1,5 @@
 Welcome to the de-exchange-node wiki!
 
-Welcome to the de-exchange-node wiki!
-
 The best place to start learning about de-exchange-node is to read the [Requirements](https://github.com/deginner/de-exchange-node/wiki/Requirements), [Functional Spec](https://github.com/deginner/de-exchange-node/wiki/Functional-Spec), and [Design Spec](https://github.com/deginner/de-exchange-node/wiki/Design-Spec).
 
 # Roadmap
