@@ -3,3 +3,5 @@ The matching engine should perform at at least 1000 trades per second. It should
 Payments will be made and received using transaction networks like Bitcoin, Dash, and Crypto Capital (fiat).
 
 Both REST and websocket APIs will be provided, but a UI is out of the scope of this project.
+
+![simple overview](http://i.imgur.com/BDtuyIL.jpg)
