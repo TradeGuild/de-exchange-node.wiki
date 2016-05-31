@@ -28,3 +28,9 @@ For payments and wallet functionality, de-exchange-node uses [desw](https://gith
 This project should use the bitjws + swagger API framework. That is, it will implement a flask-bitjws API, and publish notifications to a bitjws-sockjs-server.
 
 ![framework](http://i.imgur.com/aaVOJ6I.jpg)
+
+### Data Models and Storage
+
+As usual with flask-bitjws, sqlalchemy will be used to store the data in the sql database of the administrator's choice.
+
+![API Framework](http://i.imgur.com/WwsfkV6.jpg)
