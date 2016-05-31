@@ -1,0 +1,3 @@
+Each de-exchange-node instance is a service that provides bid/ask exchange matching for a single market pair. It maintains the orderbook and matches orders into trades. This service has a bitjws API, and does not provide either wallet or user interface.
+
+For example, a de-exchange-node service could be used to make limit and market order trades against the BTC_USD market pair. Users would submit orders via API, and the engine would match the orders and pay out trades in BTC and USD. Both the payment for the order and for trade payout will be managed by desw.
